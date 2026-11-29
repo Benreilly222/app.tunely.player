@@ -23,7 +23,8 @@ jobs:
           if [ "$(ls -A /tmp/x | wc -l)" = "1" ] && [ -d "/tmp/x/$(ls -A /tmp/x)" ]; then
             SRC="/tmp/x/$(ls -A /tmp/x)"
           fi
-          rsync -a --exclude='/.github/workflows/' "$SRC"/ ./
+          # Mirror the zip: files missing from it are deleted (the zip must be the WHOLE project)
+          rsync -a --delete --exclude='/.git/' --exclude='/.github/workflows/' "$SRC"/ ./
           rm -f "$ZIP"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
