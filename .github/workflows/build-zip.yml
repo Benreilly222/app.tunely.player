@@ -20,4 +20,72 @@ jobs:
           rm -rf /tmp/x && mkdir /tmp/x
           unzip -q "$ZIP" -d /tmp/x
           SRC=/tmp/x
-          if [ "$(ls -A
+          if [ "$(ls -A /tmp/x | wc -l)" = "1" ] && [ -d "/tmp/x/$(ls -A /tmp/x)" ]; then
+            SRC="/tmp/x/$(ls -A /tmp/x)"
+          fi
+          rsync -a --exclude='/.github/workflows/' "$SRC"/ ./
+          rm -f "$ZIP"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "Nothing to commit"; else
+            git commit -m "Extract $ZIP into repo root"
+            git push
+          fi
+
+  build:
+    needs: extract
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Free disk space
+        run: |
+          df -h /
+          sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/.ghcup /usr/local/share/boost /opt/hostedtoolcache/CodeQL /usr/share/swift /usr/local/share/powershell /usr/local/lib/node_modules /opt/microsoft /opt/google/chrome || true
+          sudo docker image prune --all --force || true
+          sudo apt-get clean || true
+          df -h /
+
+      - name: Add 6 GB swap
+        run: |
+          sudo swapoff -a || true
+          sudo rm -f /mnt/swapfile /swapfile
+          sudo fallocate -l 6G /swapfile
+          sudo chmod 600 /swapfile
+          sudo mkswap /swapfile
+          sudo swapon /swapfile
+          free -h
+          df -h /
+
+      - uses: actions/setup-java@v4
+        with:
+          java-version: '21'
+          distribution: 'temurin'
+
+      - name: Low-memory Gradle settings
+        run: |
+          mkdir -p ~/.gradle
+          printf '%s\n' \
+            'org.gradle.jvmargs=-Xmx5g -XX:MaxMetaspaceSize=1g -Dfile.encoding=UTF-8' \
+            'kotlin.compiler.execution.strategy=in-process' \
+            'org.gradle.workers.max=1' \
+            'org.gradle.parallel=false' \
+            'org.gradle.caching=true' \
+            'kotlin.incremental=false' > ~/.gradle/gradle.properties
+          cat ~/.gradle/gradle.properties
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Build APK
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleFossDebug --stacktrace
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Tunely-apk
+          path: app/build/outputs/apk/foss/debug/*.apk
