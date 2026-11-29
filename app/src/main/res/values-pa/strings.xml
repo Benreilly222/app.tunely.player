@@ -1811,8 +1811,6 @@
     <string name="donation_prompt_support">ਵਿਕਾਸ ਦਾ ਸਮਰਥਨ ਕਰੋ</string>
     <string name="donation_prompt_later">ਸ਼ਾਇਦ ਬਾਅਦ ਵਿੱਚ</string>
     <string name="donation_prompt_never">ਦੁਬਾਰਾ ਨਾ ਦਿਖਾਓ</string>
-    <string name="about_creator">ਸਿਰਜਣਹਾਰ</string>
-    <string name="about_creator_name">ਏ-ਈਡੀਵ</string>
     <string name="about_website">ਵੈੱਬਸਾਈਟ</string>
     <string name="about_website_address">flow-tube.org</string>
     <string name="about_reddit">Reddit</string>
@@ -4006,7 +4004,6 @@
     <string name="settings_changelog_all_releases">GitHub \'ਤੇ ਸਾਰੇ ਰੀਲੀਜ਼</string>
     <string name="settings_changelog_expand">ਬਦਲਾਅ ਦਿਖਾਓ</string>
     <string name="settings_changelog_collapse">ਤਬਦੀਲੀਆਂ ਨੂੰ ਲੁਕਾਓ</string>
-    <string name="settings_creator_role">Flow ਦਾ ਸਿਰਜਣਹਾਰ ਅਤੇ ਵਿਕਾਸਕਾਰ</string>
     <string name="device_info_section_device">ਡਿਵਾਈਸ</string>
     <string name="device_info_section_system">ਸਿਸਟਮ</string>
     <string name="device_info_section_display">ਡਿਸਪਲੇ</string>

@@ -1,0 +1,15 @@
+TUNELY MUSIC CHANGE LOG
+VERSION: 1.0.0
+DATE: 2026-11-29
+STATUS: stable
+
+HIGHLIGHTS
+- Tunely Music: a music-only app. It opens straight into Music, with Library and Downloads beside it
+- New music home with a greeting, quick search and quick ways in: Identify a song, Playlists, Moods and genres
+- New bright Tunely theme, new app icon and splash screen
+- Library shows only your music: history, playlists, liked music, downloads and local files
+
+INCLUDED FROM FLOW
+- Synced lyrics, crossfade, equalizer, sleep timer and music casting
+- Offline downloads and local media playback
+- On-device recommendations: no account, no tracking

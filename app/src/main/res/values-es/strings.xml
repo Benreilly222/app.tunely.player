@@ -928,7 +928,6 @@
     <string name="support_flow_dev_desc">Si Flow te resulta útil, puedes apoyarlo en Open Collective, Patreon o con criptomonedas mas abajo. ¡Gracias!</string>
     <string name="thank_you_support_message">¡Gracias por su apoyo! ❤️</string>
     <string name="donation_address_clip_label">Dirección de donación</string>
-    <string name="about_creator">Creador</string>
     <string name="github_subtitle">Código fuente y problemas</string>
     <string name="newpipe_extractor_title">Extractor de NewPipe</string>
     <string name="newpipe_extractor_subtitle">Biblioteca de extracción central</string>
@@ -2063,7 +2062,6 @@
     <string name="download_url_expired">URL caducada (403). Es necesario volver a obtenerla.</string>
     <string name="download_sabr_failed">Error en la descarga SABR</string>
     <string name="download_sabr_failed_try_again">Error en la descarga SABR. Inténtalo de nuevo.</string>
-    <string name="about_creator_name">A-EDev</string>
     <string name="about_website_address">flow-tube.org</string>
     <string name="about_reddit">Reddit</string>
     <string name="about_reddit_subtitle">r/Flow_Official</string>
@@ -4383,7 +4381,6 @@
     <string name="settings_changelog_all_releases">Todas las versiones en GitHub</string>
     <string name="settings_changelog_expand">Mostrar cambios</string>
     <string name="settings_changelog_collapse">Ocultar cambios</string>
-    <string name="settings_creator_role">Creador y desarrollador de Flow</string>
     <string name="device_info_section_device">Dispositivo</string>
     <string name="device_info_section_system">Sistema</string>
     <string name="device_info_section_display">Pantalla</string>

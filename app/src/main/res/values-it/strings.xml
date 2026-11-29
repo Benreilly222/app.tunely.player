@@ -870,7 +870,6 @@
     <string name="thank_you_support_message">Grazie per il tuo supporto! ❤️</string>
     <string name="address_copied_toast">Indirizzo copiato negli appunti</string>
     <string name="donation_address_clip_label">Indirizzo di donazione</string>
-    <string name="about_creator">Creatore</string>
     <string name="about_website">Sito web</string>
     <string name="github_subtitle">Codice sorgente e segnalazioni</string>
     <string name="newpipe_extractor_title">Estrattore di NewPipe</string>
@@ -1896,7 +1895,6 @@
     <string name="playlist_filter_owned">Posseduto</string>
     <string name="content_settings_hide_unplayable_subscriptions_title">Nascondi i video non riproducibili dalle Iscrizioni</string>
     <string name="content_settings_hide_unplayable_subscriptions_subtitle">Nascondi i video privati, rimossi e limitati che non riescono ad essere riprodotti</string>
-    <string name="about_creator_name">A-EDev</string>
     <string name="about_website_address">flow.aedev.me</string>
     <string name="about_reddit">Reddit</string>
     <string name="about_reddit_subtitle">r/Flow_Official</string>
@@ -4207,7 +4205,6 @@
     <string name="settings_changelog_all_releases">Tutte le versioni su GitHub</string>
     <string name="settings_changelog_expand">Mostra modifiche</string>
     <string name="settings_changelog_collapse">Nascondi modifiche</string>
-    <string name="settings_creator_role">Creatore e sviluppatore di Flow</string>
     <string name="device_info_section_device">Dispositivo</string>
     <string name="device_info_section_system">Sistema</string>
     <string name="device_info_section_display">Schermo</string>

@@ -1200,7 +1200,6 @@
     <string name="donation_prompt_support">개발 후원</string>
     <string name="donation_prompt_later">나중에</string>
     <string name="donation_prompt_never">다시 표시하지 않음</string>
-    <string name="about_creator">개발자</string>
     <string name="about_website">웹사이트</string>
     <string name="github_subtitle">소스 코드 및 문제 보고</string>
     <string name="newpipe_extractor_title">NewPipe Extractor</string>
@@ -2662,7 +2661,6 @@
         <item quantity="other">%1$d 스레드</item>
     </plurals>
     <string name="support_flow_open_collective">Open Collective에서 Flow 지원</string>
-    <string name="about_creator_name">A-EDev</string>
     <string name="about_website_address">flow-tube.org</string>
     <string name="about_reddit">레딧</string>
     <string name="about_reddit_subtitle">r/Flow_Official</string>
@@ -3949,7 +3947,6 @@
     <string name="settings_changelog_all_releases">GitHub의 모든 릴리스</string>
     <string name="settings_changelog_expand">변경사항 표시</string>
     <string name="settings_changelog_collapse">변경사항 숨기기</string>
-    <string name="settings_creator_role">Flow의 제작자이자 개발자</string>
     <string name="device_info_section_device">장치</string>
     <string name="device_info_section_system">체계</string>
     <string name="device_info_section_display">표시하다</string>

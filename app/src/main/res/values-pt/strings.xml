@@ -1867,8 +1867,6 @@
     <string name="donation_prompt_support">Apoiar o desenvolvimento</string>
     <string name="donation_prompt_later">Talvez mais tarde</string>
     <string name="donation_prompt_never">Não mostre novamente</string>
-    <string name="about_creator">Criador</string>
-    <string name="about_creator_name">A-EDev</string>
     <string name="about_website">Site</string>
     <string name="about_website_address">flow-tube.org</string>
     <string name="about_reddit">Reddit</string>
@@ -4099,7 +4097,6 @@
     <string name="settings_changelog_all_releases">Todos os lançamentos em GitHub</string>
     <string name="settings_changelog_expand">Mostrar alterações</string>
     <string name="settings_changelog_collapse">Ocultar alterações</string>
-    <string name="settings_creator_role">Criador e desenvolvedor de Flow</string>
     <string name="device_info_section_device">Dispositivo</string>
     <string name="device_info_section_system">Sistema</string>
     <string name="device_info_section_display">Ecrã</string>

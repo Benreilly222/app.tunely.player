@@ -1762,8 +1762,6 @@
     <string name="donation_prompt_support">サポート開発</string>
     <string name="donation_prompt_later">たぶん後で</string>
     <string name="donation_prompt_never">二度と表示しない</string>
-    <string name="about_creator">クリエイター</string>
-    <string name="about_creator_name">A-EDev</string>
     <string name="about_website">ウェブサイト</string>
     <string name="about_website_address">flow-tube.org</string>
     <string name="about_reddit">Reddit</string>
@@ -3762,7 +3760,6 @@
     <string name="settings_changelog_all_releases">GitHub のすべてのリリース</string>
     <string name="settings_changelog_expand">変更を表示</string>
     <string name="settings_changelog_collapse">変更を非表示にする</string>
-    <string name="settings_creator_role">Flow の作成者および開発者</string>
     <string name="device_info_section_device">デバイス</string>
     <string name="device_info_section_system">システム</string>
     <string name="device_info_section_display">画面</string>

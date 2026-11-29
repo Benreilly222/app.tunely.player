@@ -586,7 +586,6 @@
     <string name="address_copied_toast">Adresse copiée dans le presse-papiers</string>
     <string name="donation_address_clip_label">Adresse de Don</string>
     <!-- Écran À Propos -->
-    <string name="about_creator">Créateur</string>
     <string name="about_website">Site Web</string>
     <string name="github_subtitle">Code source &amp; Problèmes</string>
     <string name="newpipe_extractor_title">NewPipe Extractor</string>
@@ -2210,7 +2209,6 @@
     <string name="import_other_youtube_clients">Importer depuis d\'autres clients YouTube</string>
     <string name="fallback_your_saved_shorts">Vos shorts enregistrés</string>
     <string name="discord_presence_playing_fallback">Joué dans Tunely</string>
-    <string name="about_creator_name">A-EDev</string>
     <string name="about_website_address">flow.aedev.me</string>
     <string name="about_reddit">Reddit</string>
     <string name="about_reddit_subtitle">r/Flow_Official</string>
@@ -4239,7 +4237,6 @@
     <string name="settings_changelog_all_releases">Toutes les versions sur GitHub</string>
     <string name="settings_changelog_expand">Afficher les modifications</string>
     <string name="settings_changelog_collapse">Masquer les modifications</string>
-    <string name="settings_creator_role">Créateur et développeur de Flow</string>
     <string name="device_info_section_device">Appareil</string>
     <string name="device_info_section_system">Système</string>
     <string name="device_info_section_display">Afficher</string>

@@ -1645,8 +1645,6 @@
     <string name="donation_prompt_support">ສະຫນັບສະຫນູນການພັດທະນາ</string>
     <string name="donation_prompt_later">ບາງທີຕໍ່ມາ</string>
     <string name="donation_prompt_never">ຢ່າສະແດງອີກ</string>
-    <string name="about_creator">ຜູ້ສ້າງ</string>
-    <string name="about_creator_name">A-EDev</string>
     <string name="about_website">ເວັບໄຊທ໌</string>
     <string name="about_website_address">flow-tube.org</string>
     <string name="about_reddit">Reddit</string>
@@ -3709,7 +3707,6 @@
     <string name="settings_changelog_all_releases">ການປ່ອຍທັງໝົດໃນ GitHub</string>
     <string name="settings_changelog_expand">ສະແດງການປ່ຽນແປງ</string>
     <string name="settings_changelog_collapse">ເຊື່ອງການປ່ຽນແປງ</string>
-    <string name="settings_creator_role">ຜູ້ສ້າງ ແລະຜູ້ພັດທະນາ Flow</string>
     <string name="device_info_section_device">ອຸປະກອນ</string>
     <string name="device_info_section_system">ລະບົບ</string>
     <string name="device_info_section_display">ຈໍສະແດງຜົນ</string>

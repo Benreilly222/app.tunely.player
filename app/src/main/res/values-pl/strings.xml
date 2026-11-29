@@ -711,7 +711,6 @@
     <string name="donation_prompt_support">Wesprzyj rozwój</string>
     <string name="donation_prompt_later">Może później</string>
     <string name="donation_prompt_never">Nie pokazuj ponownie</string>
-    <string name="about_creator">Twórca</string>
     <string name="about_website">Strona Internetowa</string>
     <string name="github_subtitle">Kod źródłowy i Zgłaszanie Błędów</string>
     <string name="newpipe_extractor_title">NewPipe Extractor</string>
@@ -1613,7 +1612,6 @@
     <string name="location_internal_app_desc">Dostępne wyłącznie dla aplikacji — pliki mogą zostać usunięte w przypadku odinstalowania aplikacji</string>
     <string name="location_manual_hint">/storage/emulated/0/…</string>
     <string name="location_badge_active">Aktywny</string>
-    <string name="about_creator_name">A-EDev</string>
     <string name="about_website_address">flow.aedev.me</string>
     <string name="about_reddit">Reddit</string>
     <string name="about_license_name">GNU GPL v3</string>
@@ -4299,7 +4297,6 @@
     <string name="settings_changelog_all_releases">Wszystkie wydania na GitHub</string>
     <string name="settings_changelog_expand">Pokaż zmiany</string>
     <string name="settings_changelog_collapse">Ukryj zmiany</string>
-    <string name="settings_creator_role">Twórca i programista Flow</string>
     <string name="device_info_section_device">Urządzenie</string>
     <string name="device_info_section_system">System</string>
     <string name="device_info_section_display">Wyświetlacz</string>

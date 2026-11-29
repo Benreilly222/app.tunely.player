@@ -1832,8 +1832,6 @@
     <string name="donation_prompt_support">Toetada arengut</string>
     <string name="donation_prompt_later">Võib-olla hiljem</string>
     <string name="donation_prompt_never">Ära näita uuesti</string>
-    <string name="about_creator">Looja</string>
-    <string name="about_creator_name">A-EDev</string>
     <string name="about_website">Veebisait</string>
     <string name="about_website_address">flow-tube.org</string>
     <string name="about_reddit">Reddit</string>
@@ -4014,7 +4012,6 @@
     <string name="settings_changelog_all_releases">Kõik versioonid saidil GitHub</string>
     <string name="settings_changelog_expand">Kuva muudatused</string>
     <string name="settings_changelog_collapse">Peida muudatused</string>
-    <string name="settings_creator_role">Flow looja ja arendaja</string>
     <string name="device_info_section_device">Seade</string>
     <string name="device_info_section_system">Süsteem</string>
     <string name="device_info_section_display">Ekraan</string>

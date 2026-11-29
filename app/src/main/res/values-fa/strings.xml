@@ -1808,8 +1808,6 @@
     <string name="donation_prompt_support">پشتیبانی از توسعه</string>
     <string name="donation_prompt_later">شاید بعدا</string>
     <string name="donation_prompt_never">دیگر نشان نده</string>
-    <string name="about_creator">خالق</string>
-    <string name="about_creator_name">A-EDev</string>
     <string name="about_website">وب سایت</string>
     <string name="about_website_address">flow-tube.org</string>
     <string name="about_reddit">Reddit</string>
@@ -4006,7 +4004,6 @@
     <string name="settings_changelog_all_releases">همه منتشر شده در GitHub</string>
     <string name="settings_changelog_expand">نمایش تغییرات</string>
     <string name="settings_changelog_collapse">پنهان کردن تغییرات</string>
-    <string name="settings_creator_role">خالق و توسعه دهنده Flow</string>
     <string name="device_info_section_device">دستگاه</string>
     <string name="device_info_section_system">سیستم</string>
     <string name="device_info_section_display">نمایش</string>

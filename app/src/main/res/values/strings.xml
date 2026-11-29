@@ -2328,13 +2328,13 @@
     <string name="donation_prompt_later">Maybe later</string>
     <string name="donation_prompt_never">Don\'t show again</string>
     <!-- About Screen -->
-    <string name="about_creator">Built on Flow</string>
-    <string name="about_creator_name">A-EDev</string>
+    <string name="about_creator">Developer</string>
+    <string name="about_creator_name">@TylerDurdenme</string>
     <string name="about_website">Website</string>
     <string name="about_website_address">flow-tube.org</string>
     <string name="about_reddit">Reddit</string>
     <string name="about_reddit_subtitle">r/Flow_Official</string>
-    <string name="github_subtitle">Source code &amp; Issues</string>
+    <string name="github_subtitle">Tunely Music source code &amp; issues</string>
     <string name="newpipe_extractor_title">NewPipe Extractor</string>
     <string name="newpipe_extractor_credit">Where Tunely\'s YouTube extraction began</string>
     <string name="about_license">License</string>
@@ -4888,7 +4888,7 @@
     <string name="settings_changelog_all_releases">All releases on GitHub</string>
     <string name="settings_changelog_expand">Show changes</string>
     <string name="settings_changelog_collapse">Hide changes</string>
-    <string name="settings_creator_role">Creator of Flow, the open-source app Tunely is built on</string>
+    <string name="settings_creator_role">Developer of Tunely Music · Message on Telegram</string>
     <string name="device_info_section_device">Device</string>
     <string name="device_info_section_system">System</string>
     <string name="device_info_section_display">Display</string>
@@ -5530,4 +5530,8 @@
     <string name="tunely_chip_identify">Identify a song</string>
     <string name="tunely_chip_playlists">Playlists</string>
     <string name="tunely_chip_moods">Moods &amp; genres</string>
+    <!-- Tunely About -->
+    <string name="about_telegram">Telegram</string>
+    <string name="about_built_on_flow">Built on Flow</string>
+    <string name="about_built_on_flow_subtitle">Open-source app by A-EDev (GPL-3.0)</string>
 </resources>

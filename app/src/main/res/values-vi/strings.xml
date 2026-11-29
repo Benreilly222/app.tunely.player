@@ -1202,8 +1202,6 @@
     <string name="donation_prompt_support">Hỗ trợ phát triển</string>
     <string name="donation_prompt_later">Để sau</string>
     <string name="donation_prompt_never">Không hiện lại</string>
-    <string name="about_creator">Tác giả</string>
-    <string name="about_creator_name">A-EDev</string>
     <string name="about_website">Trang web</string>
     <string name="about_website_address">flow-tube.org</string>
     <string name="about_reddit">Reddit</string>
@@ -4018,7 +4016,6 @@
     <string name="settings_changelog_all_releases">Tất cả bản phát hành trên GitHub</string>
     <string name="settings_changelog_expand">Hiện thay đổi</string>
     <string name="settings_changelog_collapse">Ẩn thay đổi</string>
-    <string name="settings_creator_role">Người tạo và phát triển Flow</string>
     <string name="device_info_section_device">Thiết bị</string>
     <string name="device_info_section_system">Hệ thống</string>
     <string name="device_info_section_display">Màn hình</string>

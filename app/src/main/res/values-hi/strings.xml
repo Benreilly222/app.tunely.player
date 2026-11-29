@@ -782,7 +782,6 @@
     <string name="thank_you_support_message">आपके समर्थन के लिए धन्यवाद! ❤️</string>
     <string name="address_copied_toast">पता क्लिपबोर्ड पर कॉपी किया गया</string>
     <string name="donation_address_clip_label">दान पता</string>
-    <string name="about_creator">निर्माता</string>
     <string name="about_website">वेबसाइट</string>
     <string name="github_subtitle">स्रोत कोड और मुद्दे</string>
     <string name="newpipe_extractor_title">NewPipe Extractor</string>
@@ -2135,7 +2134,6 @@
     <string name="donation_prompt_support">विकास का समर्थन करें</string>
     <string name="donation_prompt_later">शायद बाद में</string>
     <string name="donation_prompt_never">दोबारा मत दिखाना</string>
-    <string name="about_creator_name">A-EDev</string>
     <string name="about_website_address">प्रवाह-tube.org</string>
     <string name="about_reddit">reddit</string>
     <string name="about_reddit_subtitle">r/Flow_Official</string>
@@ -4024,7 +4022,6 @@
     <string name="settings_changelog_all_releases">GitHub पर सभी रिलीज़</string>
     <string name="settings_changelog_expand">परिवर्तन दिखाएँ</string>
     <string name="settings_changelog_collapse">परिवर्तन छिपाएँ</string>
-    <string name="settings_creator_role">Flow के निर्माता और डेवलपर</string>
     <string name="device_info_section_device">उपकरण</string>
     <string name="device_info_section_system">प्रणाली</string>
     <string name="device_info_section_display">प्रदर्शन</string>

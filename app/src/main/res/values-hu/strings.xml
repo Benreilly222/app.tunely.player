@@ -1808,8 +1808,6 @@
     <string name="donation_prompt_support">Támogassa a fejlesztést</string>
     <string name="donation_prompt_later">Talán később</string>
     <string name="donation_prompt_never">Ne mutasd újra</string>
-    <string name="about_creator">Teremtő</string>
-    <string name="about_creator_name">A-EDev</string>
     <string name="about_website">Weboldal</string>
     <string name="about_website_address">flow-tube.org</string>
     <string name="about_reddit">Reddit</string>
@@ -4006,7 +4004,6 @@
     <string name="settings_changelog_all_releases">Az GitHub összes kiadása</string>
     <string name="settings_changelog_expand">Változások megjelenítése</string>
     <string name="settings_changelog_collapse">Módosítások elrejtése</string>
-    <string name="settings_creator_role">Az Flow megalkotója és fejlesztője</string>
     <string name="device_info_section_device">Eszköz</string>
     <string name="device_info_section_system">Rendszer</string>
     <string name="device_info_section_display">Kijelző</string>

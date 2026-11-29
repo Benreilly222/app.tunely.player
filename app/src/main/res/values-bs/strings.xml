@@ -1863,8 +1863,6 @@
     <string name="donation_prompt_support">Podrška razvoju</string>
     <string name="donation_prompt_later">Možda kasnije</string>
     <string name="donation_prompt_never">Ne prikazuj ponovo</string>
-    <string name="about_creator">Kreator</string>
-    <string name="about_creator_name">A-EDev</string>
     <string name="about_website">Website</string>
     <string name="about_website_address">flow-tube.org</string>
     <string name="about_reddit">Reddit</string>
@@ -4099,7 +4097,6 @@
     <string name="settings_changelog_all_releases">Sva izdanja na GitHub</string>
     <string name="settings_changelog_expand">Prikaži promjene</string>
     <string name="settings_changelog_collapse">Sakrij promjene</string>
-    <string name="settings_creator_role">Kreator i programer Flow</string>
     <string name="device_info_section_device">Uređaj</string>
     <string name="device_info_section_system">Sistem</string>
     <string name="device_info_section_display">Display</string>

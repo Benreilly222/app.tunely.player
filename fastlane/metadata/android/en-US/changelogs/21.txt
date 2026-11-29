@@ -1,0 +1,5 @@
+Tunely Music 1.0.0
+
+- Music-only app with a new music home
+- New bright theme, icon and splash screen
+- Library shows only your music

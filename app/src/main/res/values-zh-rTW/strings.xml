@@ -1971,8 +1971,6 @@
     <string name="donation_prompt_support">支持開發</string>
     <string name="donation_prompt_later">以後再說</string>
     <string name="donation_prompt_never">不再顯示</string>
-    <string name="about_creator">開發者</string>
-    <string name="about_creator_name">A-EDev</string>
     <string name="about_website">網站</string>
     <string name="about_website_address">flow-tube.org</string>
     <string name="about_reddit">Reddit</string>
@@ -3628,7 +3626,6 @@
     <string name="settings_changelog_all_releases">GitHub 上的所有版本</string>
     <string name="settings_changelog_expand">顯示變更內容</string>
     <string name="settings_changelog_collapse">隱藏變更內容</string>
-    <string name="settings_creator_role">Flow 的創作者與開發者</string>
     <string name="device_info_section_device">裝置</string>
     <string name="device_info_section_system">系統</string>
     <string name="device_info_section_display">顯示</string>

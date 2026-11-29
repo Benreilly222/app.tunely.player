@@ -1,1 +1,1 @@
-Privacy-respecting YouTube and Music client with local recommendations.
+Ad-free music player: songs, playlists, lyrics, downloads. No account needed.

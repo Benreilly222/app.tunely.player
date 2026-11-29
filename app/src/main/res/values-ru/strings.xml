@@ -1635,7 +1635,6 @@
     <string name="tools_subtitle">Установите напоминания, чтобы сбалансировать свои зрительские привычки</string>
     <string name="donation_prompt_title">Нравится Flow?</string>
     <string name="donation_prompt_methods">Открытый коллектив · Patreon · Биткойн · Эфириум · Солана · USDT · Monero</string>
-    <string name="about_creator">Автор</string>
     <string name="newpipe_extractor_title">NewPipe Extractor</string>
     <string name="newpipe_extractor_subtitle">Основная библиотека парсинга</string>
     <string name="about_license">Лицензия</string>
@@ -1916,7 +1915,6 @@
     <string name="content_settings_restored_music_mini_player_subtitle">Покажите свой последний музыкальный сеанс после его восстановления</string>
     <string name="content_settings_hide_unplayable_subscriptions_title">Скрывать неподдерживаемые видео из подписок</string>
     <string name="content_settings_hide_unplayable_subscriptions_subtitle">Скрыть частные, удаленные и ограниченные видео, которые не воспроизводятся</string>
-    <string name="about_creator_name">A-EDev</string>
     <string name="about_website_address">flow-tube.org</string>
     <string name="about_reddit">Reddit</string>
     <string name="about_reddit_subtitle">r/Flow_Official</string>
@@ -3938,7 +3936,6 @@
     <string name="settings_diagnostics_share_summary">Сведения об устройстве, предупреждения и отчеты о сбоях</string>
     <string name="settings_custom_theme_default_name">Моя тема</string>
     <string name="settings_changelog_version">Версия %1$s</string>
-    <string name="settings_creator_role">Создатель и разработчик Flow</string>
     <string name="settings_sleep_window_summary">Окно для сна: %1$s</string>
     <string name="settings_custom_theme_editor_title">Изменить тему</string>
     <string name="settings_diagnostics_android_value">Android %1$s (SDK %2$d)</string>

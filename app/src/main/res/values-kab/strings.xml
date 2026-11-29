@@ -1809,8 +1809,6 @@
     <string name="donation_prompt_support">Ɛiwen n usnulfu</string>
     <string name="donation_prompt_later">Ahat ticki.</string>
     <string name="donation_prompt_never">Ur ttɛawademt ara tikkelt nniḍen.</string>
-    <string name="about_creator">Inesnulfuṛ</string>
-    <string name="about_creator_name">A-Edit</string>
     <string name="about_website">Asmel web</string>
     <string name="about_website_address">tazzla-tube.org</string>
     <string name="about_reddit">Rẓemt</string>
@@ -4007,7 +4005,6 @@
     <string name="settings_changelog_all_releases">Ayen akk i d-yettilin deg GitHub</string>
     <string name="settings_changelog_expand">Ssken-d ibeddilen</string>
     <string name="settings_changelog_collapse">Ffer ibeddilen</string>
-    <string name="settings_creator_role">Asnulfu d usnulfu n Flow</string>
     <string name="device_info_section_device">Igenni</string>
     <string name="device_info_section_system">Anagraw</string>
     <string name="device_info_section_display">Isseknay</string>

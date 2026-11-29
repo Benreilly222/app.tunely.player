@@ -1,11 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Tunely monochrome (themed) icon: a vinyl record -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <path android:fillColor="#FF000000" android:fillType="evenOdd"
-        android:pathData="M54,26 a28,28 0 1,1 0,56 a28,28 0 1,1 0,-56z M54,43 a11,11 0 1,1 0,22 a11,11 0 1,1 0,-22z" />
-    <path android:fillColor="#FF000000" android:pathData="M54,48 a6,6 0 1,1 0,12 a6,6 0 1,1 0,-12z" />
+    <group android:pivotX="54" android:pivotY="54" android:scaleX="0.95" android:scaleY="0.95" android:translateX="2">
+    <path android:fillColor="#FF000000" android:pathData="M25.1,44.6 h13.8 a2.1,2.1 0 0 1 0,4.2 h-13.8 a2.1,2.1 0 0 1 0,-4.2 z" />
+    <path android:fillColor="#FF000000" android:pathData="M23.1,51.9 h15.8 a2.1,2.1 0 0 1 0,4.2 h-15.8 a2.1,2.1 0 0 1 0,-4.2 z" />
+    <path android:fillColor="#FF000000" android:pathData="M25.1,59.2 h13.8 a2.1,2.1 0 0 1 0,4.2 h-13.8 a2.1,2.1 0 0 1 0,-4.2 z" />
+    <path android:fillColor="#FF000000" android:pathData="M44,39 Q44,33 49.2,36 L74.8,51 Q79,54 74.8,57 L49.2,72 Q44,75 44,69 Z" />
+    </group>
 </vector>

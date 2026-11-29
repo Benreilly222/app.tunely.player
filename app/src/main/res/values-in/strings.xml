@@ -954,7 +954,6 @@
     <string name="thank_you_support_message">Terima kasih atas dukungan Anda! ❤️</string>
     <string name="address_copied_toast">Alamat disalin ke papan klip</string>
     <string name="donation_address_clip_label">Alamat Donasi</string>
-    <string name="about_creator">Pembuat</string>
     <string name="about_website">Situs Web</string>
     <string name="github_subtitle">Kode sumber &amp; Masalah</string>
     <string name="newpipe_extractor_title">NewPipe Extractor</string>
@@ -1870,7 +1869,6 @@
     <string name="playback_speed_multiplier">%1$s×</string>
     <string name="playback_speed_multiplier_precise">%1$.2f×</string>
     <string name="channel_metadata_unavailable">Informasi kanal tidak tersedia</string>
-    <string name="about_creator_name">A-EDev</string>
     <string name="about_website_address">flow-tube.org</string>
     <string name="about_reddit">Reddit</string>
     <string name="about_reddit_subtitle">r/Flow_Official</string>
@@ -3060,7 +3058,6 @@
     <string name="settings_changelog_all_releases">Semua rilis di GitHub</string>
     <string name="settings_changelog_expand">Tampilkan perubahan</string>
     <string name="settings_changelog_collapse">Sembunyikan perubahan</string>
-    <string name="settings_creator_role">Kreator dan pengembang Flow</string>
     <string name="device_info_section_device">Perangkat</string>
     <string name="device_info_section_system">Sistem</string>
     <string name="device_info_section_display">Tampilan</string>

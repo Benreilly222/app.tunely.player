@@ -1200,7 +1200,6 @@
     <string name="donation_prompt_support">支持发展</string>
     <string name="donation_prompt_later">也许稍后</string>
     <string name="donation_prompt_never">不再显示</string>
-    <string name="about_creator">创作者</string>
     <string name="about_website">网站</string>
     <string name="github_subtitle">源代码和问题</string>
     <string name="newpipe_extractor_title">NewPipe 提取器</string>
@@ -2971,7 +2970,6 @@
     <string name="import_takeout_music_library_name">YouTube Music 媒体库</string>
     <string name="import_yt_watch_later_desc">将 Google Takeout 导出的 YouTube CSV 文件直接导入「稍后观看」，文件名不限。</string>
     <string name="support_flow_open_collective">在 Open Collective 上支持 Flow</string>
-    <string name="about_creator_name">A-EDev</string>
     <string name="about_website_address">flow-tube.org</string>
     <string name="about_reddit_subtitle">r/Flow_Official</string>
     <string name="newpipe_extractor_credit">Tunely 的 YouTube 内容提取功能由此起步</string>
@@ -4382,7 +4380,6 @@
     <string name="settings_changelog_all_releases">GitHub 上的所有发行版</string>
     <string name="settings_changelog_expand">显示更新内容</string>
     <string name="settings_changelog_collapse">隐藏更新内容</string>
-    <string name="settings_creator_role">Flow 的创作者和开发者</string>
     <string name="device_info_section_device">设备</string>
     <string name="device_info_section_system">系统</string>
     <string name="device_info_section_display">显示</string>

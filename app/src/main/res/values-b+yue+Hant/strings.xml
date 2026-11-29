@@ -1762,8 +1762,6 @@
     <string name="donation_prompt_support">支持發展</string>
     <string name="donation_prompt_later">可能遲啲</string>
     <string name="donation_prompt_never">唔好再顯示</string>
-    <string name="about_creator">創造者</string>
-    <string name="about_creator_name">A-EDev</string>
     <string name="about_website">網站</string>
     <string name="about_website_address">流管 . org</string>
     <string name="about_reddit">Reddit</string>
@@ -3922,7 +3920,6 @@
     <string name="settings_changelog_all_releases">所有發佈都係喺 GitHub 上面發佈</string>
     <string name="settings_changelog_expand">顯示變更</string>
     <string name="settings_changelog_collapse">隱藏變更</string>
-    <string name="settings_creator_role">Flow 嘅創作者同開發者</string>
     <string name="device_info_section_device">設備</string>
     <string name="device_info_section_system">系統</string>
     <string name="device_info_section_display">佈置</string>

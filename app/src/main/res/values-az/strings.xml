@@ -1201,7 +1201,6 @@
     <string name="donation_prompt_support">İnkişafı dəstəklə</string>
     <string name="donation_prompt_later">Bəlkə sonra</string>
     <string name="donation_prompt_never">Təkrar göstərmə</string>
-    <string name="about_creator">Yaradıcı</string>
     <string name="about_website">Veb-sayt</string>
     <string name="github_subtitle">Mənbə kodu və Problemlər</string>
     <string name="newpipe_extractor_title">NewPipe Extractor</string>
@@ -2708,7 +2707,6 @@
         <item quantity="other">%1$d axın</item>
     </plurals>
     <string name="support_flow_open_collective">Open Collective-də Flow-u dəstəkləyin</string>
-    <string name="about_creator_name">A-EDev</string>
     <string name="about_website_address">flow-tube.org</string>
     <string name="about_reddit">Reddit</string>
     <string name="about_reddit_subtitle">r/Flow_Official</string>
@@ -4033,7 +4031,6 @@
     <string name="settings_changelog_all_releases">GitHub-da bütün buraxılışlar</string>
     <string name="settings_changelog_expand">Dəyişiklikləri göstər</string>
     <string name="settings_changelog_collapse">Dəyişiklikləri gizlət</string>
-    <string name="settings_creator_role">Flow-un yaradıcısı və tərtibatçısı</string>
     <string name="device_info_section_device">Cihaz</string>
     <string name="device_info_section_system">Sistem</string>
     <string name="device_info_section_display">Ekran</string>

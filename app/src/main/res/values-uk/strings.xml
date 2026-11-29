@@ -941,7 +941,6 @@
     <string name="thank_you_support_message">Дякую вам за вашу підтримку! ❤️</string>
     <string name="address_copied_toast">Адреса скопійована до буферу обміну</string>
     <string name="donation_address_clip_label">Адреса для пожертв</string>
-    <string name="about_creator">Автор</string>
     <string name="about_website">Сайт</string>
     <string name="github_subtitle">Вихідний код та помилки</string>
     <string name="newpipe_extractor_title">NewPipe Extractor</string>
@@ -1981,7 +1980,6 @@
     <string name="ui_downloading">Завантаження</string>
     <string name="ui_in_library">В бібліотеці</string>
     <string name="ui_flow_logo">Логотип Tunely</string>
-    <string name="about_creator_name">A-EDev</string>
     <string name="about_website_address">flow-tube.org</string>
     <string name="about_reddit">Reddit</string>
     <string name="about_reddit_subtitle">r/Flow_Official</string>
@@ -3619,7 +3617,6 @@
     <string name="settings_changelog_all_releases">Усі релізи на GitHub</string>
     <string name="settings_changelog_expand">Показати зміни</string>
     <string name="settings_changelog_collapse">Приховати зміни</string>
-    <string name="settings_creator_role">Творець і розробник Flow</string>
     <string name="device_info_section_device">Пристрій</string>
     <string name="device_info_section_system">Система</string>
     <string name="device_info_section_display">Екран</string>
