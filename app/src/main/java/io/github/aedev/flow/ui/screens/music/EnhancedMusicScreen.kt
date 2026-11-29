@@ -205,7 +205,7 @@ fun EnhancedMusicScreen(
             hideOnScroll = topBarHideOnScroll,
             header = {
                 FlowTopBar(
-                    title = stringResource(R.string.screen_title_music),
+                    title = stringResource(R.string.app_name),
                     actions = {
                         IconButton(onClick = onSearchClick) {
                             Icon(Icons.Outlined.Search, stringResource(R.string.search))
@@ -264,6 +264,15 @@ fun EnhancedMusicScreen(
                             modifier = Modifier.fillMaxSize(),
                             contentPadding = PaddingValues(top = topPadding, bottom = flowBottomContentPadding(FeedBottomClearance)),
                         ) {
+                            item(key = "tunely_home_header", contentType = "tunely_home_header") {
+                                MusicHomeHeader(
+                                    onSearchClick = onSearchClick,
+                                    onRecognizeClick = onRecognizeClick,
+                                    onPlaylistsClick = onAllPlaylistsClick,
+                                    onMoodsClick = { onMoodsClick(null) },
+                                    showRecognize = showRecognize,
+                                )
+                            }
                             musicHomeFeed(
                                 uiState = uiState,
                                 sectionOrder = sectionOrder,

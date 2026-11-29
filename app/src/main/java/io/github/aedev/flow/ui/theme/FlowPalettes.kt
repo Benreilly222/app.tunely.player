@@ -17,29 +17,30 @@ object FlowPalettes {
             ThemeMode.DARK to
                 PalettePair(
                     id = "default",
+                    // Tunely: coral pink to violet, from the Tunely banner and launcher icon.
                     light =
                         PaletteSeed(
-                            primary = Color(0xFFFF0000),
+                            primary = Color(0xFFA62BC4),
                             onPrimary = Color(0xFFFFFFFF),
-                            secondary = Color(0xFF606060),
-                            background = Color(0xFFFFFFFF),
-                            surface = Color(0xFFF3F3F3),
-                            onSurface = Color(0xFF111111),
-                            onSurfaceVariant = Color(0xFF5F5F5F),
-                            outline = Color(0xFFD7D7D7),
-                            error = Color(0xFFD32F2F),
+                            secondary = Color(0xFFE5486A),
+                            background = Color(0xFFFFF8FC),
+                            surface = Color(0xFFF7EDF7),
+                            onSurface = Color(0xFF231629),
+                            onSurfaceVariant = Color(0xFF66566E),
+                            outline = Color(0xFFE3D3E7),
+                            error = Color(0xFFBA1A1A),
                         ),
                     dark =
                         PaletteSeed(
-                            primary = Color(0xFFFF0000),
-                            onPrimary = Color(0xFFFFFFFF),
-                            secondary = Color(0xFFAAAAAA),
-                            background = Color(0xFF0F0F0F),
-                            surface = Color(0xFF1D1D1D),
-                            onSurface = Color(0xFFF4F4F4),
-                            onSurfaceVariant = Color(0xFFB8B8B8),
-                            outline = Color(0xFF343434),
-                            error = Color(0xFFEF5350),
+                            primary = Color(0xFFE4A3FF),
+                            onPrimary = Color(0xFF3B0A4F),
+                            secondary = Color(0xFFFF8FA3),
+                            background = Color(0xFF140E18),
+                            surface = Color(0xFF221A27),
+                            onSurface = Color(0xFFF6ECF8),
+                            onSurfaceVariant = Color(0xFFCDBBD4),
+                            outline = Color(0xFF41354A),
+                            error = Color(0xFFFFB4AB),
                         ),
                 ),
             ThemeMode.MONOCHROME to

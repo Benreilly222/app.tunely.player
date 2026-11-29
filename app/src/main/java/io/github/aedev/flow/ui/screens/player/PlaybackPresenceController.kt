@@ -74,7 +74,7 @@ internal class PlaybackPresenceController(
     fun armNotificationFor(video: Video) =
         playerManager.startBackgroundService(
             videoId = video.id,
-            title = video.title.ifEmpty { "Flow Player" },
+            title = video.title.ifEmpty { "Tunely" },
             channel = video.channelName,
             thumbnail = video.thumbnailUrl,
         )

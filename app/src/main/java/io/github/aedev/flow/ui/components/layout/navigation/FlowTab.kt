@@ -83,18 +83,15 @@ fun visibleFlowTabs(
     order: List<Int>,
     visibility: NavigationVisibility,
 ): List<FlowTab> {
+    // Tunely is a music app: the video tabs (Home, Shorts, Subscriptions, Explore) and the video
+    // Search tab never show. Music leads, Library always follows, Downloads stays optional.
     val enabled =
         buildSet {
-            if (visibility.home) add(FlowTab.Home)
-            if (visibility.shorts) add(FlowTab.Shorts)
-            if (visibility.music) add(FlowTab.Music)
-            add(FlowTab.Subscriptions)
+            add(FlowTab.Music)
             add(FlowTab.Library)
-            if (visibility.search) add(FlowTab.Search)
-            if (visibility.categories) add(FlowTab.Explore)
             if (visibility.downloads) add(FlowTab.Downloads)
         }
-    return (order + DEFAULT_NAV_TAB_ORDER)
+    return (listOf(FlowTab.Music.id) + order + DEFAULT_NAV_TAB_ORDER)
         .distinct()
         .mapNotNull(FlowTab::fromId)
         .filter(enabled::contains)
@@ -112,5 +109,5 @@ fun resolveDefaultFlowTab(
     visibility: NavigationVisibility,
 ): FlowTab {
     val visible = visibleFlowTabs(order, visibility)
-    return visible.firstOrNull { it.id == preferredId } ?: visible.first()
+    return visible.firstOrNull { it == FlowTab.Music } ?: visible.firstOrNull { it.id == preferredId } ?: visible.first()
 }

@@ -59,12 +59,13 @@ internal enum class LibrarySection(
         /** The sections under "Your content" in the order Library lays them out. */
         fun content(separatePlaylistKinds: Boolean): List<LibrarySection> =
             buildList {
+                // Tunely is music-only: no Watch later, liked videos or saved Shorts.
                 add(HISTORY)
-                if (separatePlaylistKinds) addAll(listOf(VIDEO_PLAYLISTS, MUSIC_PLAYLISTS)) else add(PLAYLISTS)
-                addAll(listOf(WATCH_LATER, LIKED_VIDEOS, LIKED_MUSIC, DOWNLOADS, SAVED_SHORTS))
+                add(if (separatePlaylistKinds) MUSIC_PLAYLISTS else PLAYLISTS)
+                addAll(listOf(LIKED_MUSIC, DOWNLOADS))
             }
 
-        val settingsAndData: List<LibrarySection> = listOf(LOCAL_MEDIA, NOTES, SETTINGS)
+        val settingsAndData: List<LibrarySection> = listOf(LOCAL_MEDIA, SETTINGS)
 
         fun fromStored(names: Set<String>): Set<LibrarySection> = entries.filterTo(HashSet()) { it.name in names }
     }
