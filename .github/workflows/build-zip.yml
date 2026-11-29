@@ -12,7 +12,7 @@ jobs:
   extract:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Unzip into repo root and commit
         run: |
           ZIP=$(ls *.zip 2>/dev/null | head -n1 || true)
