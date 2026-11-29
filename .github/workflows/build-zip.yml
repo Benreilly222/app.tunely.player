@@ -5,6 +5,9 @@ on:
     paths: ['*.zip']
 permissions:
   contents: write
+concurrency:
+  group: tunely-build
+  cancel-in-progress: false
 jobs:
   extract:
     runs-on: ubuntu-24.04
@@ -32,16 +35,39 @@ jobs:
   build:
     needs: extract
     runs-on: ubuntu-24.04
-    timeout-minutes: 60
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.ref_name }}
+
+      # Private-repo runners have ~7 GB RAM: add swap so dexing does not get killed
+      - name: Add 10 GB swap
+        run: |
+          sudo swapoff -a || true
+          sudo fallocate -l 10G /mnt/swapfile
+          sudo chmod 600 /mnt/swapfile
+          sudo mkswap /mnt/swapfile
+          sudo swapon /mnt/swapfile
+          free -h
+
       - uses: actions/setup-java@v4
         with:
           java-version: '21'
           distribution: 'temurin'
-      - run: mkdir -p ~/.gradle && cp .github/ci-gradle.properties ~/.gradle/gradle.properties
+
+      - name: Low-memory Gradle settings
+        run: |
+          mkdir -p ~/.gradle
+          cat > ~/.gradle/gradle.properties <<'EOF'
+          org.gradle.jvmargs=-Xmx5g -XX:MaxMetaspaceSize=1g -Dfile.encoding=UTF-8
+          kotlin.compiler.execution.strategy=in-process
+          org.gradle.workers.max=1
+          org.gradle.parallel=false
+          org.gradle.caching=true
+          kotlin.incremental=false
+          EOF
+
       - uses: gradle/actions/setup-gradle@v4
       - run: chmod +x gradlew
       - run: ./gradlew assembleFossDebug --stacktrace
